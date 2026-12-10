@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scrapper ML Evaluation Workbench</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="rail">
+      <div class="brand"><span class="crosshair">⊕</span><div><strong>SCRAPPER LAB</strong><small>ML evaluation workbench</small></div></div>
+      <div class="rail-note">Compare the fit, then inspect the failure.</div>
+      <nav>
+        <button class="nav-item active" data-tab="leaderboard"><span>01</span>Leaderboard &amp; tuning</button>
+        <button class="nav-item" data-tab="explain"><span>02</span>Explainability &amp; diagnostics</button>
+        <button class="nav-item" data-tab="predict"><span>03</span>Predictor &amp; slicing</button>
+        <button class="nav-item" data-tab="drift"><span>04</span>Drift simulator</button>
+      </nav>
+      <div class="rail-foot"><span class="dot"></span><span id="health">Checking artifacts…</span></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div><p class="kicker">Interactive ML Model Evaluation</p><h1>Lost Ark Scrapper DPS</h1></div>
+        <div class="run-status"><span>RUN</span><b id="row-count">—</b><small>scoped rows</small></div>
+      </header>
+
+      <section class="context-strip">
+        <label>Dataset <select id="dataset-select" aria-label="Dataset"><option>Lost Ark Scrapper</option></select></label>
+        <label>Mode <select id="mode-select" aria-label="Modeling mode"><option>Pre-Raid</option><option selected>Post-Raid</option></select></label>
+        <span class="context-copy" id="context-copy">Loading evaluation context…</span>
+      </section>
+
+      <section class="workbench-guide card">
+        <details open>
+          <summary>New to ML? Start here</summary>
+          <div class="guide-grid">
+            <p><b>What this workbench does:</b> it learns the relationship between your Scrapper/support inputs and cleared-raid DPS, tests several model families, then shows where each model is reliable or uncertain.</p>
+            <p><b>How to read scores:</b> R² is explained variance, where 1.0 is ideal. RMSE and MAE are prediction errors in DPS, so lower is better. MAE is easier to interpret because it is the average absolute miss.</p>
+            <p><b>Why validation matters:</b> 5-fold cross-validation trains on four fifths of the rows and checks the remaining fifth, rotating five times. This estimates performance on new raids rather than memorized rows.</p>
+            <p><b>Model families:</b> Ridge and ElasticNet are linear baselines; Random Forest and Gradient Boosting learn nonlinear interactions; MLP is a neural network. “Tuning” searches sensible hyperparameter combinations before scoring.</p>
+          </div>
+        </details>
+      </section>
+
+      <section id="tab-leaderboard" class="tab-panel active">
+        <div class="section-head"><div><p class="kicker">Model leaderboard</p><h2>Which fit earns the next look?</h2></div><p>Every row is tuned with randomized search and scored with 5-fold validation. Lower error is better.</p></div>
+        <div class="card explainer-card"><h3>What this table means</h3><p>Use R² to compare how much variation a model captures. Use MAE for the typical DPS miss. RMSE penalizes large misses more heavily. Fit is training time; inference is the time to score one row. Best parameters are the settings selected during tuning.</p></div>
+        <div class="metric-row" id="leader-metrics"></div>
+        <div class="card table-card"><div class="card-head"><h3>Tuned model comparison</h3><span class="status-chip">R² · RMSE · MAE · runtime</span></div><div class="table-wrap"><table id="leader-table"><thead><tr><th>Model</th><th>R²</th><th>RMSE</th><th>MAE</th><th>Fit</th><th>Inference</th><th>Best parameters</th></tr></thead><tbody></tbody></table></div></div>
+      </section>
+
+      <section id="tab-explain" class="tab-panel">
+        <div class="section-head"><div><p class="kicker">Explainability</p><h2>See what moves the prediction</h2></div><p>High-resolution SHAP views and residual diagnostics generated from the same fitted artifacts.</p></div>
+        <div class="card explainer-card diagnostics-guide"><h3>How to read these graphs</h3><p><b>SHAP beeswarm:</b> each dot is a row; right means that feature pushed DPS up, left means down, and color shows low/high feature values. <b>Global SHAP:</b> average absolute impact, useful for feature ranking. <b>Top feature dependence:</b> shows how the most influential feature changes the prediction across rows.</p><p><b>Residual vs predicted:</b> residual means actual minus predicted; a tight cloud around zero is desirable. <b>Actual vs predicted:</b> points near the diagonal are accurate. <b>Learning curve:</b> compares training and validation error as more data is used; a large gap suggests overfitting.</p></div>
+        <div class="control-line"><label>Model <select id="explain-model"></select></label></div>
+        <div class="plot-grid" id="plot-grid"></div>
+      </section>
+
+      <section id="tab-predict" class="tab-panel">
+        <div class="section-head"><div><p class="kicker">Side-by-side predictor</p><h2>One row, three model opinions</h2></div><p>Boss and difficulty pairs are validated against the scoped training rows before any prediction is shown.</p></div>
+        <div class="card explainer-card"><h3>What this tool does</h3><p>Enter a hypothetical raid row. The three displayed models predict DPS independently. Local SHAP contributions explain the Gradient Boosting result for this row. Slice MAE shows the typical error for a subgroup such as a support class, boss, difficulty, or Scrapper CP quartile.</p></div>
+        <div class="predict-layout"><div class="card form-card"><div class="card-head"><h3>Input row</h3><span class="status-chip">live request</span></div><div class="form-grid"><label>Boss<select id="in-boss"></select></label><label>Difficulty<select id="in-difficulty"></select></label><label>Support class<select id="in-class"></select></label><label>Scrapper CP<input id="in-scrapper-cp" type="number" step="0.01"></label><label>Support CP<input id="in-support-cp" type="number" step="0.01"></label></div><div id="buff-inputs" class="buff-grid"><label>AP uptime <output id="out-ap">80%</output><input id="in-ap" type="range" min="0" max="100" value="80"></label><label>Brand uptime <output id="out-brand">90%</output><input id="in-brand" type="range" min="0" max="100" value="90"></label><label>Identity uptime <output id="out-identity">70%</output><input id="in-identity" type="range" min="0" max="100" value="70"></label><label>Hyper uptime <output id="out-hyper">45%</output><input id="in-hyper" type="range" min="0" max="100" value="45"></label></div><div id="pair-warning" class="warning" hidden></div><button id="predict-btn" class="primary">Run side-by-side prediction</button></div><div><div class="prediction-cards" id="prediction-cards"><div class="empty-state">Submit a valid row to compare models.</div></div><div class="card local-card"><div class="card-head"><h3>Local SHAP contributions</h3><span class="status-chip">top effects</span></div><div id="local-shap" class="bar-list"><div class="empty-state">The explanation will appear with the prediction.</div></div></div></div></div>
+        <div class="card slice-card"><div class="card-head"><h3>Slice-level error bars</h3><label>Slice <select id="slice-select"><option value="support_class">support_class</option><option value="current_boss">current_boss</option><option value="difficulty">difficulty</option><option value="scrapper_cp_quartile">scrapper_cp quartiles</option></select></label></div><p class="helper-text">Each bar is the Gradient Boosting MAE for that subgroup. Shorter bars mean smaller typical errors.</p><div id="slice-bars" class="slice-bars"></div></div>
+      </section>
+
+      <section id="tab-drift" class="tab-panel">
+        <div class="section-head"><div><p class="kicker">Covariate drift</p><h2>Drift is a scenario, not a surprise</h2></div><p>Move the sliders to inject realistic shifts, then compare PSI / KS alerts with model degradation.</p></div>
+        <div class="card explainer-card"><h3>What drift means</h3><p>Drift happens when future raid inputs no longer resemble training data. CP inflation increases both CP fields, buff decay reduces uptime, and boss-mix shift changes the boss distribution. PSI and KS measure distribution change; larger values mean more shift. Delta R², RMSE, and MAE show how that shift changes model performance.</p></div>
+        <div class="drift-layout"><div class="card form-card"><div class="card-head"><h3>Scenario controls</h3><span class="status-chip">Post-Raid</span></div><label>CP inflation <output id="drift-cp-out">20%</output><input id="drift-cp" type="range" min="0" max="50" value="20"></label><label>Buff decay <output id="drift-buff-out">15%</output><input id="drift-buff" type="range" min="0" max="50" value="15"></label><label>Boss-mix shift <output id="drift-mix-out">25%</output><input id="drift-mix" type="range" min="0" max="100" value="25"></label><button id="drift-btn" class="primary">Run drift scenario</button></div><div class="card"><div class="card-head"><h3>Model degradation</h3><span id="drift-summary" class="status-chip">not run</span></div><div class="table-wrap"><table id="drift-table"><thead><tr><th>Model</th><th>Δ R²</th><th>Δ RMSE</th><th>Δ MAE</th></tr></thead><tbody><tr><td colspan="4" class="empty-state">Run a scenario to inspect degradation.</td></tr></tbody></table></div></div></div><div class="card drift-stats"><div class="card-head"><h3>Feature drift alerts</h3><span class="status-chip">PSI / KS</span></div><div id="drift-bars"></div></div>
+      </section>
+    </main>
+  </div>
+  <script src="/assets/app.js"></script>
+</body>
+</html>

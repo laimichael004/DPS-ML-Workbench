@@ -1,0 +1,208 @@
+{
+  "datasets": {
+    "Lost Ark Scrapper": {
+      "rows": 672,
+      "target": "scrapper_dps",
+      "allowed_bosses": [
+        "Abyss Lord Kazeros",
+        "Death Incarnate Kazeros",
+        "Witch of Agony, Serca",
+        "Corvus Tul Rak",
+        "Belgardin, Arbiter of Death",
+        "Phaetus An Kragma",
+        "Archbishop Arcenos",
+        "Arcenos, Vanguard of Fanaticism"
+      ],
+      "valid_difficulties": [
+        "Hard",
+        "Level 3",
+        "Normal"
+      ],
+      "boss_difficulty_pairs": {
+        "Abyss Lord Kazeros": [
+          "Hard"
+        ],
+        "Death Incarnate Kazeros": [
+          "Hard"
+        ],
+        "Witch of Agony, Serca": [
+          "Hard"
+        ],
+        "Corvus Tul Rak": [
+          "Hard"
+        ],
+        "Belgardin, Arbiter of Death": [
+          "Hard",
+          "Normal"
+        ],
+        "Phaetus An Kragma": [
+          "Hard",
+          "Normal"
+        ],
+        "Archbishop Arcenos": [
+          "Level 3"
+        ],
+        "Arcenos, Vanguard of Fanaticism": [
+          "Level 3"
+        ]
+      },
+      "support_classes": [
+        "Artist",
+        "Bard",
+        "Paladin",
+        "Valkyrie"
+      ],
+      "ranges": {
+        "scrapper_cp": {
+          "min": 4659.5400390625,
+          "max": 8180.31982421875
+        },
+        "support_cp": {
+          "min": 1964.71997070313,
+          "max": 8480.0498046875
+        },
+        "support_ap": {
+          "min": 0.703051555991607,
+          "max": 0.993103496988092
+        },
+        "support_brand": {
+          "min": 0.692312022564342,
+          "max": 0.997237361097706
+        },
+        "support_identity": {
+          "min": 0.297531231181044,
+          "max": 0.988027218024529
+        },
+        "support_hyper": {
+          "min": 0.166607450146413,
+          "max": 0.707762894251252
+        }
+      },
+      "features": {
+        "pre_raid": [
+          "support_class",
+          "support_cp",
+          "scrapper_cp",
+          "current_boss",
+          "difficulty"
+        ],
+        "post_raid": [
+          "support_class",
+          "support_cp",
+          "scrapper_cp",
+          "current_boss",
+          "difficulty",
+          "support_ap",
+          "support_brand",
+          "support_identity",
+          "support_hyper"
+        ]
+      },
+      "source": "attached scrapper_raid_data.csv"
+    },
+    "California Housing": {
+      "rows": 20640,
+      "source": "California Housing, sklearn.datasets",
+      "features": [
+        "MedInc",
+        "HouseAge",
+        "AveRooms",
+        "AveBedrms",
+        "Population",
+        "AveOccup",
+        "Latitude",
+        "Longitude"
+      ],
+      "target": "target",
+      "mode": "Benchmark"
+    },
+    "Ames Housing": {
+      "rows": 1460,
+      "source": "Ames Housing, OpenML house_prices",
+      "features": [
+        "MSSubClass",
+        "MSZoning",
+        "LotFrontage",
+        "LotArea",
+        "Street",
+        "Alley",
+        "LotShape",
+        "LandContour",
+        "Utilities",
+        "LotConfig",
+        "LandSlope",
+        "Neighborhood",
+        "Condition1",
+        "Condition2",
+        "BldgType",
+        "HouseStyle",
+        "OverallQual",
+        "OverallCond",
+        "YearBuilt",
+        "YearRemodAdd",
+        "RoofStyle",
+        "RoofMatl",
+        "Exterior1st",
+        "Exterior2nd",
+        "MasVnrType",
+        "MasVnrArea",
+        "ExterQual",
+        "ExterCond",
+        "Foundation",
+        "BsmtQual",
+        "BsmtCond",
+        "BsmtExposure",
+        "BsmtFinType1",
+        "BsmtFinSF1",
+        "BsmtFinType2",
+        "BsmtFinSF2",
+        "BsmtUnfSF",
+        "TotalBsmtSF",
+        "Heating",
+        "HeatingQC",
+        "CentralAir",
+        "Electrical",
+        "1stFlrSF",
+        "2ndFlrSF",
+        "LowQualFinSF",
+        "GrLivArea",
+        "BsmtFullBath",
+        "BsmtHalfBath",
+        "FullBath",
+        "HalfBath",
+        "BedroomAbvGr",
+        "KitchenAbvGr",
+        "KitchenQual",
+        "TotRmsAbvGrd",
+        "Functional",
+        "Fireplaces",
+        "FireplaceQu",
+        "GarageType",
+        "GarageYrBlt",
+        "GarageFinish",
+        "GarageCars",
+        "GarageArea",
+        "GarageQual",
+        "GarageCond",
+        "PavedDrive",
+        "WoodDeckSF",
+        "OpenPorchSF",
+        "EnclosedPorch",
+        "3SsnPorch",
+        "ScreenPorch",
+        "PoolArea",
+        "PoolQC",
+        "Fence",
+        "MiscFeature",
+        "MiscVal",
+        "MoSold",
+        "YrSold",
+        "SaleType",
+        "SaleCondition"
+      ],
+      "target": "target",
+      "mode": "Benchmark"
+    }
+  },
+  "generated_at": "2026-12-10T02:42:04.804534+00:00"
+}

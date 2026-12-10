@@ -1,0 +1,170 @@
+{
+  "Lost Ark Scrapper | Pre-Raid": {
+    "Ridge": {
+      "shap_beeswarm": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/ridge_shap_beeswarm.png",
+      "shap_bar": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/ridge_shap_bar.png",
+      "shap_dependence": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/ridge_shap_dependence.png",
+      "residuals": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/ridge_residuals.png",
+      "actual_predicted": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/ridge_actual_predicted.png",
+      "learning_curve": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/ridge_learning_curve.png"
+    },
+    "ElasticNet": {
+      "shap_beeswarm": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/elasticnet_shap_beeswarm.png",
+      "shap_bar": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/elasticnet_shap_bar.png",
+      "shap_dependence": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/elasticnet_shap_dependence.png",
+      "residuals": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/elasticnet_residuals.png",
+      "actual_predicted": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/elasticnet_actual_predicted.png",
+      "learning_curve": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/elasticnet_learning_curve.png"
+    },
+    "Random Forest": {
+      "shap_beeswarm": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/random_forest_shap_beeswarm.png",
+      "shap_bar": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/random_forest_shap_bar.png",
+      "shap_dependence": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/random_forest_shap_dependence.png",
+      "residuals": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/random_forest_residuals.png",
+      "actual_predicted": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/random_forest_actual_predicted.png",
+      "learning_curve": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/random_forest_learning_curve.png"
+    },
+    "Gradient Boosting": {
+      "shap_beeswarm": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/gradient_boosting_shap_beeswarm.png",
+      "shap_bar": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/gradient_boosting_shap_bar.png",
+      "shap_dependence": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/gradient_boosting_shap_dependence.png",
+      "residuals": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/gradient_boosting_residuals.png",
+      "actual_predicted": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/gradient_boosting_actual_predicted.png",
+      "learning_curve": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/gradient_boosting_learning_curve.png"
+    },
+    "MLP": {
+      "shap_beeswarm": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/mlp_shap_beeswarm.png",
+      "shap_bar": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/mlp_shap_bar.png",
+      "shap_dependence": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/mlp_shap_dependence.png",
+      "residuals": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/mlp_residuals.png",
+      "actual_predicted": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/mlp_actual_predicted.png",
+      "learning_curve": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_pre_raid/mlp_learning_curve.png"
+    }
+  },
+  "Lost Ark Scrapper | Post-Raid": {
+    "Ridge": {
+      "shap_beeswarm": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/ridge_shap_beeswarm.png",
+      "shap_bar": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/ridge_shap_bar.png",
+      "shap_dependence": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/ridge_shap_dependence.png",
+      "residuals": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/ridge_residuals.png",
+      "actual_predicted": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/ridge_actual_predicted.png",
+      "learning_curve": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/ridge_learning_curve.png"
+    },
+    "ElasticNet": {
+      "shap_beeswarm": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/elasticnet_shap_beeswarm.png",
+      "shap_bar": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/elasticnet_shap_bar.png",
+      "shap_dependence": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/elasticnet_shap_dependence.png",
+      "residuals": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/elasticnet_residuals.png",
+      "actual_predicted": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/elasticnet_actual_predicted.png",
+      "learning_curve": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/elasticnet_learning_curve.png"
+    },
+    "Random Forest": {
+      "shap_beeswarm": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/random_forest_shap_beeswarm.png",
+      "shap_bar": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/random_forest_shap_bar.png",
+      "shap_dependence": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/random_forest_shap_dependence.png",
+      "residuals": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/random_forest_residuals.png",
+      "actual_predicted": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/random_forest_actual_predicted.png",
+      "learning_curve": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/random_forest_learning_curve.png"
+    },
+    "Gradient Boosting": {
+      "shap_beeswarm": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/gradient_boosting_shap_beeswarm.png",
+      "shap_bar": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/gradient_boosting_shap_bar.png",
+      "shap_dependence": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/gradient_boosting_shap_dependence.png",
+      "residuals": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/gradient_boosting_residuals.png",
+      "actual_predicted": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/gradient_boosting_actual_predicted.png",
+      "learning_curve": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/gradient_boosting_learning_curve.png"
+    },
+    "MLP": {
+      "shap_beeswarm": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/mlp_shap_beeswarm.png",
+      "shap_bar": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/mlp_shap_bar.png",
+      "shap_dependence": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/mlp_shap_dependence.png",
+      "residuals": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/mlp_residuals.png",
+      "actual_predicted": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/mlp_actual_predicted.png",
+      "learning_curve": "/home/ubuntu/mlworkbench/artifacts/plots/lost_ark_scrapper_post_raid/mlp_learning_curve.png"
+    }
+  },
+  "California Housing | Benchmark": {
+    "Ridge": {
+      "shap_beeswarm": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/ridge_shap_beeswarm.png",
+      "shap_bar": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/ridge_shap_bar.png",
+      "shap_dependence": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/ridge_shap_dependence.png",
+      "residuals": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/ridge_residuals.png",
+      "actual_predicted": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/ridge_actual_predicted.png",
+      "learning_curve": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/ridge_learning_curve.png"
+    },
+    "ElasticNet": {
+      "shap_beeswarm": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/elasticnet_shap_beeswarm.png",
+      "shap_bar": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/elasticnet_shap_bar.png",
+      "shap_dependence": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/elasticnet_shap_dependence.png",
+      "residuals": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/elasticnet_residuals.png",
+      "actual_predicted": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/elasticnet_actual_predicted.png",
+      "learning_curve": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/elasticnet_learning_curve.png"
+    },
+    "Random Forest": {
+      "shap_beeswarm": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/random_forest_shap_beeswarm.png",
+      "shap_bar": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/random_forest_shap_bar.png",
+      "shap_dependence": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/random_forest_shap_dependence.png",
+      "residuals": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/random_forest_residuals.png",
+      "actual_predicted": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/random_forest_actual_predicted.png",
+      "learning_curve": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/random_forest_learning_curve.png"
+    },
+    "Gradient Boosting": {
+      "shap_beeswarm": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/gradient_boosting_shap_beeswarm.png",
+      "shap_bar": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/gradient_boosting_shap_bar.png",
+      "shap_dependence": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/gradient_boosting_shap_dependence.png",
+      "residuals": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/gradient_boosting_residuals.png",
+      "actual_predicted": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/gradient_boosting_actual_predicted.png",
+      "learning_curve": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/gradient_boosting_learning_curve.png"
+    },
+    "MLP": {
+      "shap_beeswarm": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/mlp_shap_beeswarm.png",
+      "shap_bar": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/mlp_shap_bar.png",
+      "shap_dependence": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/mlp_shap_dependence.png",
+      "residuals": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/mlp_residuals.png",
+      "actual_predicted": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/mlp_actual_predicted.png",
+      "learning_curve": "/home/ubuntu/mlworkbench/artifacts/plots/california_housing_benchmark/mlp_learning_curve.png"
+    }
+  },
+  "Ames Housing | Benchmark": {
+    "Ridge": {
+      "shap_beeswarm": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/ridge_shap_beeswarm.png",
+      "shap_bar": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/ridge_shap_bar.png",
+      "shap_dependence": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/ridge_shap_dependence.png",
+      "residuals": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/ridge_residuals.png",
+      "actual_predicted": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/ridge_actual_predicted.png",
+      "learning_curve": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/ridge_learning_curve.png"
+    },
+    "ElasticNet": {
+      "shap_beeswarm": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/elasticnet_shap_beeswarm.png",
+      "shap_bar": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/elasticnet_shap_bar.png",
+      "shap_dependence": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/elasticnet_shap_dependence.png",
+      "residuals": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/elasticnet_residuals.png",
+      "actual_predicted": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/elasticnet_actual_predicted.png",
+      "learning_curve": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/elasticnet_learning_curve.png"
+    },
+    "Random Forest": {
+      "shap_beeswarm": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/random_forest_shap_beeswarm.png",
+      "shap_bar": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/random_forest_shap_bar.png",
+      "shap_dependence": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/random_forest_shap_dependence.png",
+      "residuals": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/random_forest_residuals.png",
+      "actual_predicted": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/random_forest_actual_predicted.png",
+      "learning_curve": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/random_forest_learning_curve.png"
+    },
+    "Gradient Boosting": {
+      "shap_beeswarm": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/gradient_boosting_shap_beeswarm.png",
+      "shap_bar": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/gradient_boosting_shap_bar.png",
+      "shap_dependence": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/gradient_boosting_shap_dependence.png",
+      "residuals": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/gradient_boosting_residuals.png",
+      "actual_predicted": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/gradient_boosting_actual_predicted.png",
+      "learning_curve": "/home/ubuntu/mlworkbench/artifacts/plots/ames_housing_benchmark/gradient_boosting_learning_curve.png"
+    },
+    "MLP": {
+      "shap_beeswarm": "artifacts/plots/ames_housing_benchmark/mlp_shap_beeswarm.png",
+      "shap_bar": "artifacts/plots/ames_housing_benchmark/mlp_shap_bar.png",
+      "shap_dependence": "artifacts/plots/ames_housing_benchmark/mlp_shap_dependence.png",
+      "residuals": "artifacts/plots/ames_housing_benchmark/mlp_residuals.png",
+      "actual_predicted": "artifacts/plots/ames_housing_benchmark/mlp_actual_predicted.png",
+      "learning_curve": "artifacts/plots/ames_housing_benchmark/mlp_learning_curve.png"
+    }
+  }
+}
